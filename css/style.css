@@ -1,0 +1,79 @@
+
+
+
+
+
+/* start header home */
+
+.header-home{
+    height: 700px;
+    /* width: 100%; */
+    background-image: url(../img/download.jpg);
+    background-size: cover;
+    
+
+}
+
+.div-success{
+    float: left;
+  width: fit-content;
+    background-color: #56a089;
+    height: fit-content;
+    margin-top: 200px;
+
+    
+}
+.clear{
+    clear: both;
+}
+
+
+hr {
+    height: 5px;
+    width: 224px;
+    background-color: #ee8a7e;
+    text-align: center;
+}
+
+.school-text{
+   color: #64a790;
+}
+/* end school-home */
+
+/* start hestegate-home */
+
+.hestegate-home{
+       height: 750px;
+
+    background-image:url(../img/Path\ 62.png) , url(../img/i-love-my-job-so-much_329181-2178.png) ;
+    background-size: cover;
+}
+
+.hestegate-home h3{
+    color: #9cd0d5;
+}
+
+.footer-home{
+    background-color: #0f7b65;
+     border-radius: 120px 120px 0px 0px;;
+}
+
+.footer-home h3{
+    color: #ee8a7e;
+}
+.footer-home h5{
+    color: #f3f9f9;
+}
+
+/* end hestegate-home */
+
+@media (max-width:1023px) {
+    .hestegate-home{
+        height: fit-content;
+         margin-bottom: 50px;
+}
+.school-home img{
+    width: 300px;
+}
+    }
+   
